@@ -1,0 +1,4 @@
+# Aplikasi ini menggunakan Python 3 Standard Library (tanpa dependency eksternal).
+# Pastikan Python 3.10+ dan Tkinter tersedia:
+#   Ubuntu/Debian: sudo apt install python3-tk
+#   Windows: Tkinter sudah termasuk dalam installer resmi Python.
